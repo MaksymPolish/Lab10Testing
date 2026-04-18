@@ -1,0 +1,26 @@
+{
+  "name": "lab10testing",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "report": "playwright show-report"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MaksymPolish/Lab10Testing.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MaksymPolish/Lab10Testing/issues"
+  },
+  "homepage": "https://github.com/MaksymPolish/Lab10Testing#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.59.1"
+  }
+}
